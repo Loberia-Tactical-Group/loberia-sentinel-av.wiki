@@ -1,58 +1,97 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Loberia-Tactical-Group/loberia-sentinel-av/main/Loberia-OS%20Logo.png" width="700" alt="Loberia Alpha Node">
+</p>
+
 # 🛡️ Loberia Sentinel AV | Tactical Documentation Hub
-Version: 1.0.0-Stable
+> **"Information is the high ground. We hold it."**
 
-Classification: Open Source Security Engine
+**Version:** `1.0.0-Stable`  
+**Classification:** `Open Source Security Engine`  
+**Lead Architect:** `@XL0b3r14X`
 
-Lead Architect: @XL0b3r14X
+---
 
-Welcome to the official technical intelligence center for Loberia Sentinel AV. This repository houses the core logic for our cross-platform threat detection system.
+## 📂 Table of Contents
+* [⚙️ System Overview](#system-overview)
+* [🏗️ Core Architecture](#core-architecture)
+* [🚀 Deployment Guide](#deployment-guide)
+* [📜 Hardening Protocols](#hardening-protocols)
+* [📡 Project Roadmap](#project-roadmap)
 
-📂 Table of Contents
+---
 
-[System Overview](https://www.google.com/search?q=%23system-overview) - The philosophy behind Loberia.
+## ⚙️ System Overview
+**Loberia Sentinel AV** is engineered as a proactive, high-performance security layer. Unlike bloated commercial solutions, our engine focuses on:
 
-[Core Architecture](https://www.google.com/search?q=%23core-architecture) - How the engine processes threats.
+* **Minimalist Footprint:** Optimized for **Windows X Lite** and stripped Linux kernels. Zero unnecessary overhead.
+* **Heuristic Analysis:** Goes beyond simple signature matching; we analyze behavioral anomalies in real-time.
+* **Integrity Guard:** Constant monitoring of critical system binaries and configuration files to prevent unauthorized persistence.
+* **Privacy-First:** Strictly zero telemetry. Your data never leaves the node.
 
-[Deployment Guide](https://www.google.com/search?q=%23deployment-guide) - How to install and initialize the sentinel.
+---
 
-[Hardening Protocols](https://www.google.com/search?q=%23hardening-protocols) - Integration with Linux/Windows Lite systems.
+## 🏗️ Core Architecture (The Engine)
+The sentinel operates through a **Tri-Layer Tactical Structure**:
 
-[Roadmap](https://www.google.com/search?q=%23project-roadmap) - Future modules and AI integration.
+1.  **Sentinel-Scanner:** Real-time I/O monitoring and file entropy calculation to detect encrypted or packed malware.
+2.  **Kernel-Shield (Upcoming):** A low-level driver designed for deep system protection and anti-rootkit measures.
+3.  **AI-Evaluator:** Seamless integration with **Gemini/Llama** models to predict and classify unknown threat patterns before they execute.
 
-⚙️ System Overview
-Loberia Sentinel AV is designed as a lightweight, high-performance security layer. Unlike bloated commercial solutions, our engine focuses on:
 
-* Minimalist Footprint: Optimized for Windows X Lite and stripped Linux kernels.
 
-* Heuristic Analysis: Beyond simple signature matching; we look for behavioral anomalies.
+---
 
-* Integrity Guard: Constant monitoring of critical system binaries and configuration files.
+## 🚀 Deployment Guide (Quick Start)
+To initialize the sentinel in your tactical environment, execute the following commands:
 
-🛠️ Core Architecture (The Engine)
-The sentinel operates through three main tactical layers:
+---
 
-* Sentinel-Scanner: Real-time I/O monitoring and file entropy calculation.
-
-* Kernel-Shield: (Upcoming) Low-level driver for deep system protection.
-
-* AI-Evaluator: Integration with Gemini/Llama models to predict unknown threat patterns.
-
-🚀 Quick Start (CLI)
-To initialize the sentinel in your environment, use the following deployment command:
-
-Bash
-# Clone the repository
+### 🐧 Linux Deployment
+```bash
+# Clone the tactical repository
 git clone https://github.com/Loberia-Tactical-Group/loberia-sentinel-av.git
 
-# Initialize the sentinel
+# Enter the directory
+cd loberia-sentinel-av
+
+# Initialize the sentinel core
 python3 sentinel.py --boot-scan --mode:high-security
-📡 Project Roadmap
-* [ ] Module A: Full system entropy scanner integration.
+```
+---
 
-* [ ] Module B: Automated incident response (Auto-Quarantine).
+### 🪟 Windows (PowerShell)
+```
+git clone https://github.com/Loberia-Tactical-Group/loberia-sentinel-av.git
+cd loberia-sentinel-av
+python sentinel.py --mode:stealth
+```
+---
 
-* [ ] Module C: Loberia Cloud Sync for global threat intelligence.
+### 📜 Hardening Protocols
+The engine applies specific "Rules of Engagement" depending on the host environment:
 
-**[ END OF TRANSMISSION ]**
+Network Stealth: Automatically configures firewalls to drop unsolicited packets.
 
-_Designed by Loberia Tactical Group. Security is not a product, it's a process._
+Process Isolation: Suspicious threads are sandboxed for heuristic evaluation.
+
+Trace Purge: Automatic cleaning of temporary files and execution logs after every scan cycle.
+
+---
+
+### 📡 Project Roadmap
+[x] Phase 1: Core Sanitization & Alpha Node Identity.
+
+[ ] Phase 2: Full system entropy scanner integration.
+
+[ ] Phase 3: Automated Incident Response (Auto-Quarantine).
+
+[ ] Phase 4: Loberia Cloud Sync for decentralized threat intelligence.
+
+---
+
+<p align="center">
+<b>[ END OF TRANSMISSION ]</b>
+
+
+<i>Designed by Loberia Tactical Group. Security is not a product, it's a process.</i>
+</p>
