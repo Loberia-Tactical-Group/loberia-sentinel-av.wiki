@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Loberia-Tactical-Group/loberia-sentinel-av/main/Loberia-OS%20Logo.png" width="700" alt="Loberia Alpha Node">
+  <img src="https://github.com/Loberia-Tactical-Group/Loberia-OS/blob/main/Loberia-OS%20Logo.png" width="700" alt="Loberia Alpha Node">
 </p>
 
 # 🛡️ Loberia Sentinel AV | Tactical Documentation Hub
